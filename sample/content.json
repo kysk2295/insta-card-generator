@@ -1,0 +1,19 @@
+{
+  "topic": "VIBE CODING",
+  "handle": "MAKER EVAN",
+  "accent": "#C6F24E",
+  "imageSource": "keyless",
+  "caption": "바이브 코딩, 이제 표준이 됐습니다. AI가 코드를 쓰고 사람이 비전을 말하는 시대. 8장으로 정리했어요 👉",
+  "hashtags": "#바이브코딩 #vibecoding #클로드코드 #claudecode #개발자 #AI코딩 #생산성",
+  "sources": ["Axios — Claude Code transforms vibe coding", "Hostinger — vibe coding stats 2025"],
+  "slides": [
+    { "role": "cover", "kicker": "VIBE CODING", "title": "바이브 코딩,\n이미 표준이 됐다", "imageQuery": "retro neon arcade computer crt" },
+    { "role": "content", "kicker": "DATA", "stat": "46%", "statLabel": "새로 작성되는 코드 중\nAI가 쓰는 비율", "title": "개발자 84%가 AI를 쓴다", "imageQuery": "developer code editor screen dark" },
+    { "role": "content", "kicker": "DEFINITION", "title": "'바이브 코딩' =\n비전을 말하면\n코드가 따라온다", "sub": "2025, 안드레이 카파시가 만든 말", "imageQuery": "colorful source code abstract" },
+    { "role": "content", "kicker": "TOOL", "title": "클로드 코드 =\n터미널에 사는\n'무한 머신'", "sub": "에디터를 넘어 터미널에서 사는 에이전트", "imageQuery": "dark terminal command line" },
+    { "role": "content", "kicker": "SKILLS", "title": "진짜 무기는 스킬,\nSKILL.md는 어디서나", "sub": "재사용 가능한 능력을 파일 하나로", "imageQuery": "network nodes connection abstract" },
+    { "role": "content", "kicker": "ADOPTION", "stat": "27만", "statLabel": "frontend-design 스킬\n설치 수", "title": "스킬 생태계가 폭발 중", "imageQuery": "purple code interface ui" },
+    { "role": "content", "kicker": "CAUTION", "stat": "46%", "statLabel": "AI 코드를 신뢰하지\n못한다고 답한 개발자", "title": "신뢰는 아직 흔들린다", "sub": "스탠퍼드 연구진의 경고", "imageQuery": "dark moody warning abstract" },
+    { "role": "closing", "title": "\"비전을 말하라.\n코드는 따라온다\"", "sub": "@maker.evan", "byline": "MAKER EVAN" }
+  ]
+}
